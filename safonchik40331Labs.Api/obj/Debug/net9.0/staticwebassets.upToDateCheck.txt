@@ -1,0 +1,5 @@
+wwwroot\Images\bart.jpg
+wwwroot\Images\CrimeAndPunishment.jpg
+wwwroot\Images\MasterAndMargarita.jpg
+wwwroot\Images\Onegin.jpg
+wwwroot\Images\WarAndPeace.jpg

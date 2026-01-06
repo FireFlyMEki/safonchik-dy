@@ -1,0 +1,966 @@
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.csproj.AssemblyReference.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.AssemblyInfoInputs.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.AssemblyInfo.cs
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.csproj.CoreCompileInputs.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.RazorAssemblyInfo.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.RazorAssemblyInfo.cs
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\libman.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.deps.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.runtimeconfig.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.staticwebassets.runtime.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.staticwebassets.endpoints.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.exe
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\appsettings.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.staticwebassets.runtime.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.staticwebassets.endpoints.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.exe
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.deps.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.runtimeconfig.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.pdb
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Domain.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.pdb
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Domain.pdb
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\scopedcss\bundle\safonchik40331Labs.UI.styles.css
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\scopedcss\projectbundle\safonchik40331Labs.UI.bundle.scp.css
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\22cswmdxme-7itq9swnc4.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hygzpftrqf-61n19gt1b8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\t36cg68n6k-fr7q2aak1r.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\y5jt80d3be-bqjiyaj88i.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0r0fdtr7ps-c2jlpeoesf.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9hfvdo5ao0-erw9l3u2r3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sgy21fjdkh-aexeepp0ev.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2gzr6hnfxh-d7shbmvgxk.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\um5mkvw88m-ausgxo2sd3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ppgiqgdi4i-k8d9w2qqmf.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\abw5cil0ve-cosvhxvwiu.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\63l922z6jp-ub07r2b239.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\5agrp0kqu3-fvhpjtyr6v.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bvp2o5gqg9-b7pk76d08c.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\gieircwk14-fsbi9cje9m.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\36xwujher0-rzd6atqjts.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\5vc5uw5l74-ee0r1s7dh0.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\5duqpy7kch-dxx9fxp4il.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\g4lu3mrcle-jd9uben2k1.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uujoornmqy-khv3u5hwcm.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\3m7ccs29sn-r4e9w2rdcm.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\c0m6gbqehz-lcd1t2u6c8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sgu7kalrl8-c2oey78nd0.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ibbfozh708-tdbxkamptv.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vxnhp822p6-j5mq2jizvt.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nr5rnpqdjj-06098lyss8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\05l7maxasj-nvvlpmu67g.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uuynw1zc2f-s35ty4nyc5.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sgqtk2lj1r-pj5nd1wqec.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hvw6actb15-46ein0sx1k.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hdz3pqzoqi-v0zj4ognzu.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9y6f2tye3m-37tfw0ft22.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rzz33nq8yu-hrwsygsryq.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\908pw8ycmr-pk9g2wxc8p.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\h7qyus4ekz-ft3s53vfgj.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\6trsmblew5-6cfz1n2cew.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\f1kd72ksos-6pdc2jztkx.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\keutl89ri0-493y06b0oq.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\dkdzu8a2kg-iovd86k7lj.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sr8zy4440k-vr1egmr9el.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1wukmhxx9t-kbrnm935zg.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0g5691yq2k-jj8uyg4cgr.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uyh67k7cx6-y7v9cxd14o.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\x0pwjn925r-notf2xhcfb.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0kw7ony2br-h1s4sie4z3.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\3rj9wq50p1-63fj8s7r0e.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\lk7zgsqzpv-0j3bgjxly4.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ztfx3ujiuh-7ut5xz12dk.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\xq491qw2e5-ulb8kzwt9u.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9azpl4nfpm-7pfb66144u.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\g56onj0dpf-ewwhdxptvl.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\a9x9ediynv-mz1w8ukj2e.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ol9qqu6tbe-6iw096l17f.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\mifs7aq8lc-i01htsciiv.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nkhywnrfs3-5evlqqtwgr.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bp6tdokhn3-sompes2ikw.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\mnord3egya-ooor2uc3r9.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nxy68gk0ai-vz1lb5wgrz.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\kxjuyt8pje-tx4k64bj3o.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\7ztucjsfr2-jmewjolktl.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\195h1dzvwx-y5bcpnit57.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rayh86viqy-w3zp5f4cz6.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rjwkxwf6sx-om1nmjmo0y.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1s59py8kng-6tknxedr14.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vv731hzdzq-by5nbfgjq1.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\l642rf4h7w-e4u6u19xkb.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tbk2dvh42e-4web0yx37e.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\oy1y1769ah-wgzagnjftm.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\z55woeketd-f4khmlcm6s.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\fqrfayr8jz-748nqjty2o.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\8ll7tqh08b-wi1qxcw707.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ipl0xi3se4-trms8fldb8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\z0eub3lpvf-pr3kmpy3t0.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\so9560apv2-xwdc8bhu5j.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\yl3q0nbbfu-593bbk27hb.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ffz0j76c2t-l5ab3yh3jp.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\j9hanpa8is-ei49io0xo7.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\r6jq9i9kp2-uju92n13qs.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1p58n3mk9f-tu999och3s.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0yqfw5qkh8-kk455p1gkq.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sdcgoz3p4g-7nthq6p92u.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\cwu9uwt3fp-0zw8bwa5iu.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tmjhqq5fig-47otxtyo56.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\huopndainq-4v8eqarkd7.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2nwnequqth-l3n5xuwxn8.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\6m5tc4mnzf-ilo7uva0vt.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nhdxfgotu6-qlccset4i1.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\scb6api4wt-lzl9nlhx6b.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sy47njt5cp-ag7o75518u.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\zabulkppy0-xzw0cte36n.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\37dg4kp62k-0i3buxo5is.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\aq7t589yh5-o1o13a6vjx.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\xi8d1o3gsa-ttgo8qnofa.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\498l1gamq2-2z0ns9nrw6.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\lwl7ume7oq-muycvpuwrr.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vp9wheev6n-87fc7y1x7t.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bz9zp9tuw5-jfsiqqwiad.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\he6lgmss28-isbao2gwqs.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2gqpq0ykt5-isbao2gwqs.gz
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchi.CCE4A55D.Up2Date
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\refint\safonchik40331Labs.UI.dll
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.pdb
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.genruntimeconfig.cache
+C:\Users\Dima\Downloads\Ilyutsik40331VT-main\Ilyutsik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\ref\safonchik40331Labs.UI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\refint\safonchik40331Labs.UI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.pdb
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.staticwebassets.endpoints.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\appsettings.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\libman.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.staticwebassets.endpoints.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.deps.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.runtimeconfig.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.staticwebassets.runtime.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.exe
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.staticwebassets.runtime.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.exe
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.deps.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.runtimeconfig.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.UI.pdb
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Domain.dll
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Api.pdb
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\bin\Debug\net9.0\safonchik40331Labs.Domain.pdb
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.csproj.AssemblyReference.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.AssemblyInfoInputs.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.AssemblyInfo.cs
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.csproj.CoreCompileInputs.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.RazorAssemblyInfo.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.RazorAssemblyInfo.cs
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\scopedcss\bundle\safonchik40331Labs.UI.styles.css
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\scopedcss\projectbundle\safonchik40331Labs.UI.bundle.scp.css
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\22cswmdxme-7itq9swnc4.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hygzpftrqf-61n19gt1b8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\t36cg68n6k-fr7q2aak1r.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\y5jt80d3be-bqjiyaj88i.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0r0fdtr7ps-c2jlpeoesf.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9hfvdo5ao0-erw9l3u2r3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sgy21fjdkh-aexeepp0ev.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2gzr6hnfxh-d7shbmvgxk.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\um5mkvw88m-ausgxo2sd3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ppgiqgdi4i-k8d9w2qqmf.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\abw5cil0ve-cosvhxvwiu.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\63l922z6jp-ub07r2b239.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\5agrp0kqu3-fvhpjtyr6v.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bvp2o5gqg9-b7pk76d08c.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\gieircwk14-fsbi9cje9m.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\36xwujher0-rzd6atqjts.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\5vc5uw5l74-ee0r1s7dh0.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\5duqpy7kch-dxx9fxp4il.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\g4lu3mrcle-jd9uben2k1.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uujoornmqy-khv3u5hwcm.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\3m7ccs29sn-r4e9w2rdcm.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\c0m6gbqehz-lcd1t2u6c8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sgu7kalrl8-c2oey78nd0.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ibbfozh708-tdbxkamptv.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vxnhp822p6-j5mq2jizvt.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nr5rnpqdjj-06098lyss8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\05l7maxasj-nvvlpmu67g.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uuynw1zc2f-s35ty4nyc5.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sgqtk2lj1r-pj5nd1wqec.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hvw6actb15-46ein0sx1k.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\hdz3pqzoqi-v0zj4ognzu.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9y6f2tye3m-37tfw0ft22.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rzz33nq8yu-hrwsygsryq.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\908pw8ycmr-pk9g2wxc8p.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\h7qyus4ekz-ft3s53vfgj.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\6trsmblew5-6cfz1n2cew.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\f1kd72ksos-6pdc2jztkx.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\keutl89ri0-493y06b0oq.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\dkdzu8a2kg-iovd86k7lj.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sr8zy4440k-vr1egmr9el.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1wukmhxx9t-kbrnm935zg.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0g5691yq2k-jj8uyg4cgr.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\uyh67k7cx6-y7v9cxd14o.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\x0pwjn925r-notf2xhcfb.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0kw7ony2br-h1s4sie4z3.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\3rj9wq50p1-63fj8s7r0e.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\lk7zgsqzpv-0j3bgjxly4.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ztfx3ujiuh-7ut5xz12dk.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\xq491qw2e5-ulb8kzwt9u.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\9azpl4nfpm-7pfb66144u.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\g56onj0dpf-ewwhdxptvl.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\a9x9ediynv-mz1w8ukj2e.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ol9qqu6tbe-6iw096l17f.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\mifs7aq8lc-i01htsciiv.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nkhywnrfs3-5evlqqtwgr.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bp6tdokhn3-sompes2ikw.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\mnord3egya-ooor2uc3r9.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nxy68gk0ai-vz1lb5wgrz.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\kxjuyt8pje-tx4k64bj3o.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\7ztucjsfr2-jmewjolktl.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\195h1dzvwx-y5bcpnit57.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rayh86viqy-w3zp5f4cz6.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\rjwkxwf6sx-om1nmjmo0y.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1s59py8kng-6tknxedr14.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vv731hzdzq-by5nbfgjq1.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\l642rf4h7w-e4u6u19xkb.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tbk2dvh42e-4web0yx37e.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\oy1y1769ah-wgzagnjftm.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\z55woeketd-f4khmlcm6s.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\fqrfayr8jz-748nqjty2o.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\8ll7tqh08b-wi1qxcw707.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ipl0xi3se4-trms8fldb8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\z0eub3lpvf-pr3kmpy3t0.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\so9560apv2-xwdc8bhu5j.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\yl3q0nbbfu-593bbk27hb.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\ffz0j76c2t-l5ab3yh3jp.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\j9hanpa8is-ei49io0xo7.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\r6jq9i9kp2-uju92n13qs.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\1p58n3mk9f-tu999och3s.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\0yqfw5qkh8-kk455p1gkq.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sdcgoz3p4g-7nthq6p92u.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\cwu9uwt3fp-0zw8bwa5iu.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\tmjhqq5fig-47otxtyo56.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\huopndainq-4v8eqarkd7.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2nwnequqth-l3n5xuwxn8.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\6m5tc4mnzf-ilo7uva0vt.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\nhdxfgotu6-qlccset4i1.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\scb6api4wt-lzl9nlhx6b.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\sy47njt5cp-ag7o75518u.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\zabulkppy0-xzw0cte36n.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\37dg4kp62k-0i3buxo5is.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\aq7t589yh5-o1o13a6vjx.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\xi8d1o3gsa-ttgo8qnofa.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\498l1gamq2-2z0ns9nrw6.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\lwl7ume7oq-muycvpuwrr.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\vp9wheev6n-87fc7y1x7t.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\bz9zp9tuw5-jfsiqqwiad.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\he6lgmss28-isbao2gwqs.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\compressed\2gqpq0ykt5-isbao2gwqs.gz
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchi.CCE4A55D.Up2Date
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\safonchik40331Labs.UI.genruntimeconfig.cache
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\ref\safonchik40331Labs.UI.dll

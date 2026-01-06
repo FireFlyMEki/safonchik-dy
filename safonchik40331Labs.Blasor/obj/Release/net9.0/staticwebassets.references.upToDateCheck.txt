@@ -1,0 +1,4 @@
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dima\Desktop\БГУИР\Последняя сессия\ВТ\safonchik40331VT-main\safonchik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json

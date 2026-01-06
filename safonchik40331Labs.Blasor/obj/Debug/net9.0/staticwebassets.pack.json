@@ -1,0 +1,233 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\Ilyutsik40331Labs.Blasor.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Ilyutsik40331Labs.Blasor.ugv1hd3ig1.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\Images\\CrimeAndPunishment.jpg",
+      "PackagePath": "staticwebassets\\Images\\CrimeAndPunishment.jpg"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\Images\\MasterAndMargarita.jpg",
+      "PackagePath": "staticwebassets\\Images\\MasterAndMargarita.jpg"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\Images\\Onegin.jpg",
+      "PackagePath": "staticwebassets\\Images\\Onegin.jpg"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\Images\\WarAndPeace.jpg",
+      "PackagePath": "staticwebassets\\Images\\WarAndPeace.jpg"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\Images\\bart.jpg",
+      "PackagePath": "staticwebassets\\Images\\bart.jpg"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\VisualStudioProjects\\Ilyutsik40331Labs\\Ilyutsik40331Labs.Blasor\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Ilyutsik40331Labs.Blasor.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Ilyutsik40331Labs.Blasor.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Ilyutsik40331Labs.Blasor.props",
+      "PackagePath": "build\\Ilyutsik40331Labs.Blasor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Ilyutsik40331Labs.Blasor.props",
+      "PackagePath": "buildMultiTargeting\\Ilyutsik40331Labs.Blasor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Ilyutsik40331Labs.Blasor.props",
+      "PackagePath": "buildTransitive\\Ilyutsik40331Labs.Blasor.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
